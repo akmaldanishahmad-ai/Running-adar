@@ -1,0 +1,10 @@
+{
+  "name": "ADAR RUN",
+  "short_name": "ADAR RUN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0e0b",
+  "theme_color": "#101410",
+  "description": "Running and multi-sport activity tracker",
+  "icons": []
+}

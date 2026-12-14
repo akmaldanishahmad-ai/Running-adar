@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101410"><link rel="manifest" href="manifest.webmanifest">
+<title>ADAR RUN</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">A</span><div><b>ADAR RUN</b><small>TRAIN SMART · STAY CONSISTENT</small></div></div><span class="live">● READY</span></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR TRAINING SPACE</p><h1>Setiap langkah<br><em>ada kemajuan.</em></h1><div class="hero-bottom"><div><small>AKTIVITI DIREKODKAN</small><strong id="totalActivities">0</strong></div><div><small>JUMLAH JARAK LARIAN</small><strong id="totalDistance">0.00 <i>km</i></strong></div></div></section>
+<nav><button class="tab active" data-tab="home">Ringkasan</button><button class="tab" data-tab="log">Rekod aktiviti</button><button class="tab" data-tab="history">Sejarah</button></nav>
+<section id="home" class="panel">
+<div class="section-head"><div><p class="eyebrow">OVERVIEW</p><h2>Dashboard</h2></div><span class="tag">V1.0</span></div>
+<div class="stats"><article><small>LARIAN</small><b id="runCount">0</b><span>aktiviti</span></article><article><small>SUKAN LAIN</small><b id="sportCount">0</b><span>aktiviti</span></article><article><small>TRAINING LOAD</small><b id="loadTotal">0</b><span>minit × RPE</span></article></div>
+<div class="card"><h3>Aktiviti terkini</h3><div id="latest" class="empty">Belum ada rekod. Mulakan dengan merekod aktiviti pertama.</div></div>
+<div class="card"><h3>Prinsip latihan ADAR</h3><p>Easy run · Steady run · Long run · Recovery run · Brisk walk · Rehat.</p><p class="muted">Tiada latihan interval. Sukan lain menyumbang kepada training load dan recovery, tetapi tidak menambah jarak larian.</p></div>
+</section>
+<section id="log" class="panel hidden">
+<div class="section-head"><div><p class="eyebrow">ACTIVITY TRACKER</p><h2>Rekod aktiviti</h2></div></div>
+<div class="card">
+<label>Jenis aktiviti<select id="activity">
+<optgroup label="Larian & berjalan"><option>Outdoor Run</option><option>Treadmill Run</option><option>Easy Run</option><option>Steady Run</option><option>Long Run</option><option>Recovery Run</option><option>Brisk Walk</option><option>Race / Event</option></optgroup>
+<optgroup label="Sukan lain"><option>Football</option><option>Futsal</option><option>Badminton</option><option>Basketball</option><option>Volleyball</option><option>Pingpong</option></optgroup>
+</select></label>
+<div class="grid2"><label>Tarikh<input type="date" id="date"></label><label>Tempoh (minit)<input type="number" id="duration" min="1" placeholder="Contoh: 45"></label></div>
+<div class="grid2"><label>Jarak (km) — jika ada<input type="number" id="distance" min="0" step=".01" placeholder="Contoh: 5.00"></label><label>Purata HR — jika ada<input type="number" id="hr" min="0" placeholder="bpm"></label></div>
+<label>Intensiti (RPE 1–10)<input type="range" id="rpe" min="1" max="10" value="4"><span class="rangeval"><b id="rpeVal">4</b> / 10</span></label>
+<label>Nota<textarea id="notes" rows="2" placeholder="Contoh: buku lali selesa, cuaca panas..."></textarea></label>
+<div class="actions"><button class="primary" id="save">Simpan aktiviti</button><button class="secondary" id="gps">● Mula GPS larian</button></div>
+<div id="gpsStatus" class="muted small">GPS hanya untuk larian luar. Benarkan akses lokasi apabila diminta.</div>
+<div id="gpsResult" class="gpsbox hidden"></div>
+</div>
+</section>
+<section id="history" class="panel hidden">
+<div class="section-head"><div><p class="eyebrow">YOUR JOURNEY</p><h2>Sejarah aktiviti</h2></div><button class="textbtn" id="export">Eksport CSV</button></div>
+<div id="historyList" class="empty card">Tiada rekod lagi.</div>
+</section>
+<footer>ADAR RUN · Data disimpan pada telefon/peranti ini sahaja.</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
